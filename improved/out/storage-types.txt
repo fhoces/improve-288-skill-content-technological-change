@@ -1,0 +1,32 @@
+## inddotmeans6098-gen-77.dta version 110
+   float : ind6090 ehf finger dcp sts influ fif sjc mvc depl repcon pus varch alone under reason math lang vocprep learn verbal numeric spatial form cleric motor manual color edyrs hsd hsg smc clg gtc clp lswt one edcat sex year comp_s10lag comp_s8lag hard_s10lag hard_s8lag soft_s10lag soft_s8lag equip_s10lag equip_s8lag struc_s10lag struc_s8lag allcap_s10lag allcap_s8lag comp_i10 comp_i8 hard_i10 hard_i8 soft_i10 soft_i8 equip_i10 equip_i8 struc_i10 struc_i8 allcap_i10 allcap_i8 comp_i10lag comp_i8lag hard_i10lag hard_i8lag soft_i10lag soft_i8lag equip_i10lag equip_i8lag struc_i10lag struc_i8lag allcap_i10lag allcap_i8lag nomgpo realgpo use84 use89 use93 use97 imports94 exports94 shipments94
+   str : yrtext
+   long : nipa6090
+   double : comp_s hard_s soft_s equip_s struc_s allcap_s comp_i hard_i soft_i equip_i struc_i allcap_i imports exports shipments
+## centiles-cen60basis.dta version 113
+   byte : centile
+   float : cenmath cendcp censts cenfinger cenehf censt_rt
+## inddot77means6098-centiles-cen60basis.dta version 113
+   int : ind6090 comp_s10lag comp_s8lag hard_s10lag hard_s8lag soft_s10lag soft_s8lag hard_i10lag hard_i8lag
+   float : ehf finger dcp sts influ fif sjc mvc depl repcon pus varch reason math lang vocprep learn verbal numeric spatial form cleric motor manual color edyrs hsd hsg smc clg gtc clp lswt equip_s10lag equip_s8lag struc_s10lag struc_s8lag allcap_s10lag allcap_s8lag comp_i10 comp_i8 hard_i10 hard_i8 soft_i10 soft_i8 equip_i10 equip_i8 struc_i10 struc_i8 allcap_i10 allcap_i8 comp_i10lag comp_i8lag soft_i10lag soft_i8lag equip_i10lag equip_i8lag struc_i10lag struc_i8lag allcap_i10lag allcap_i8lag nomgpo realgpo use84 use89 use93 use97 imports94 exports94 shipments94 st_math st_dcp st_sts st_finger st_ehf st_sum st_rt cenmath cendcp censts cenfinger cenehf censt_rt mqmath mqdcp mqsts mqfinger mqehf mqst_rt
+   byte : alone under one edcat sex year nipa6090 centile qmath qdcp qsts qehf qfinger qst_rt
+   str : yrtext
+   long : comp_s hard_s soft_s equip_s struc_s allcap_s comp_i hard_i soft_i equip_i struc_i allcap_i
+   double : imports exports shipments
+## dot77-8090-gen.dta version 108
+   int : occ8090
+   float : ehf finger dcp sts influ fif sjc mvc sjcmvc depl repcon pus varch reason math lang vocprep learn verbal numeric spatial form cleric motor manual color female
+## dot77-8090.dta version 108
+   int : occ8090
+   float : ehf finger dcp sts influ fif sjc mvc sjcmvc depl repcon pus varch reason math lang vocprep learn verbal numeric spatial form cleric motor manual color
+## dot91-8090-gen.dta version 108
+   int : occ8090
+   float : ehf finger dcp sts influ fif sjc depl repcon pus varch alone under reason math lang vocprep learn verbal numeric spatial form cleric motor manual color up7884 up8590 up7890 female
+## dot91-8090.dta version 108
+   int : occ8090
+   float : ehf finger dcp sts influ fif sjc depl repcon pus varch alone under reason math lang vocprep learn verbal numeric spatial form cleric motor manual color up7884 up8590 up7890
+## oct8497means-gen.dta version 111
+   byte : sex
+   int : occ8090
+   float : use97 ed97 hsd97 hsg97 smc97 clg97 clp97 fem97 use84 ed84 hsd84 hsg84 smc84 clg84 clp84 fem84
+   double : wt97 wt84

@@ -1,0 +1,19 @@
+Smoothed points (log: 8 10 8 9 7 8): 8 10 8 9 7 8 
+Cutoffs equal to the shipped file, of 99:
+  cenmath    cendcp    censts cenfinger    cenehf  censt_rt 
+       99        99        99        99        99        99 
+NULL
+Rows: 18909 
+   variable  rows  same largest_difference largest_1980_98_overall
+1     qmath 18909 18909                  0                       0
+2      qdcp 18909 18909                  0                       0
+3      qsts 18909 18909                  0                       0
+4   qfinger 18909 18909                  0                       0
+5      qehf 18909 18909                  0                       0
+6    qst_rt 18909 18909                  0                       0
+7    mqmath 18909 18909                  0                       0
+8     mqdcp 18909 18909                  0                       0
+9     mqsts 18909 18909                  0                       0
+10 mqfinger 18909 18909                  0                       0
+11    mqehf 18909 18909                  0                       0
+12  mqst_rt 18909 18909                  0                       0

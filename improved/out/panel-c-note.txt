@@ -1,0 +1,10 @@
+                                              C col5  C col6 C col7 E col5
+as the cells compute it                       2.4921 -0.0921 2.4000 1.5630
+values saved in cells G30 H30 I30 G49 H49 I49 2.4921 -0.0921 2.4000 1.5630
+as the table note describes it                2.4730  0.7187 3.1917 1.5511
+                                               E col6 E col7
+as the cells compute it                       -0.0578 1.5052
+values saved in cells G30 H30 I30 G49 H49 I49 -0.0578 1.5052
+as the table note describes it                 0.4508 2.0018
+
+Panel C, column 7, by row (nonroutine, routine): columns 5 + 6: 1.1672 1.2327  cells I28 and I29: 0.8337 0.8669  (their formulas multiply by 1000/14, not 100)

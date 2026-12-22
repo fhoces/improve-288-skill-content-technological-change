@@ -1,0 +1,7 @@
+Rows after the merge (log 2604): 2604 
+Smoothed points (log 13 12 12 10 11): 13 12 12 10 11 
+Observations (log 470): 470 
+Table 6 coefficient, math                      ours 2.941240618      authors    2.941241      SAME
+Table 6 coefficient, dcp                       ours 5.702478312      authors    5.702478      SAME
+Table 6 coefficient, sts                       ours -18.18261142     authors   -18.18261      SAME
+Table 6 coefficient, finger                    ours 1.736280277      authors     1.73628      SAME

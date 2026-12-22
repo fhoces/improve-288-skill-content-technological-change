@@ -1,0 +1,12 @@
+Percentile file: made by fig1.R 
+Rows read: 18909 
+Dropped, sex (log 12555): 12555 
+Dropped, education (log 5079): 5079 
+Dropped, years (log 991): 991 
+Dropped, computer use missing (log 4): 4 
+Mean change in computer use, 1998 weights      ours 0.1983768207     authors   0.1983768      SAME
+Observations (log 140): 140 
+Table 5 coefficient, mqmath                    ours  12.9497409      authors    12.94974      SAME
+Table 5 coefficient, mqdcp                     ours  15.9739204      authors    15.97392      SAME
+Table 5 coefficient, mqsts                     ours -15.83794523     authors   -15.83795      SAME
+Table 5 coefficient, mqfinger                  ours -14.31844709     authors   -14.31845      SAME

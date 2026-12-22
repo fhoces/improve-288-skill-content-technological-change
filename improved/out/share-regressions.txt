@@ -1,0 +1,24 @@
+   regression        specification      math          dcp          sts
+1    industry                 main 0.0072051 -0.001388552 -0.001330478
+2    industry           no weights 0.0048736 -0.000407900  0.000090295
+3    industry       142 industries 0.0072033 -0.001386296 -0.001331108
+4    industry           qX for mqX 0.0055624 -0.000092237 -0.001593315
+5  occupation                 main 0.0057457  0.000885519 -0.003096247
+6  occupation          clp84 smc84 0.0057433  0.000887663 -0.003095432
+7  occupation      weights wt84gen 0.0054774  0.000970946 -0.003004965
+8  occupation           1991 tasks 0.0061290  0.000538151 -0.002146296
+9    industry typed by the authors 0.0072051 -0.001388600 -0.001330500
+10 occupation typed by the authors 0.0057433  0.000887700 -0.003095400
+        finger         ehf   n      r2 all_five_equal
+1  -0.00135087 -0.00036332 140 0.59691           TRUE
+2  -0.00136242 -0.00042285 140 0.59599          FALSE
+3  -0.00134939 -0.00036295 142 0.59683          FALSE
+4  -0.00068286 -0.00022294 140 0.65610          FALSE
+5   0.00048536 -0.00060362 470 0.62249          FALSE
+6   0.00048537 -0.00060295 470 0.62237           TRUE
+7   0.00044342 -0.00074333 470 0.61290          FALSE
+8  -0.00096533 -0.00115526 470 0.66849          FALSE
+9  -0.00135090 -0.00036330 140      NA           TRUE
+10  0.00048540 -0.00060290 470      NA           TRUE
+factor try 1 wt8497gen 0.1826616872 
+equals 0.1826617 at 7 decimals

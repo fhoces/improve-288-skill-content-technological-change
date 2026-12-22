@@ -1,0 +1,40 @@
+1. Workbook arithmetic on the authors' typed values
+G38                                            ours 2.208451864      authors 2.208451864      SAME
+H38                                            ours 1.444484348      authors 1.444484348      SAME
+G50                                            ours 1.385133622      authors 1.385133622      SAME
+H50                                            ours 0.9059674632     authors 0.9059674632     SAME
+I50                                            ours 2.291101085      authors 2.291101085      SAME
+I45                                            ours 3.810150534      authors 3.810150534      SAME
+
+2. Panel B from the translated regressions
+G20                                            ours 2.564048698      authors  2.56404852      SAME
+H20                                            ours 0.5372520113     authors 0.5372520812     SAME
+G21                                            ours 3.162836239      authors  3.16283616      SAME
+H21                                            ours 1.041624383      authors 1.041624326      SAME
+G22                                            ours -3.135913155     authors  -3.1359141      SAME
+H22                                            ours -3.321266712     authors -3.321266453     SAME
+G23                                            ours -2.835052524     authors  -2.8350531      SAME
+H23                                            ours 0.3171519071     authors 0.3171518565     SAME
+
+3. Main output
+Industry share coefficients: our regression 
+Occupation share coefficients: as printed by the authors 
+      G38       H38       G50       H50       I50       I45     ratio 
+2.2084523 1.4444844 1.3851339 0.9059675 2.2911014 3.8101505 0.6013152 
+Numerator 2.2911 against 2.29 (0.05 percent off, inside 2.20 to 2.38: TRUE)
+Denominator 3.8102 as printed by the authors, against 3.81
+Ratio 0.6013 against 0.60
+
+4. The same with our own share coefficients (for information; not the main output)
+                                   G38     H38     G50      H50     I50     I45
+our industry, our occupation   2.20845 1.44466 1.38513 0.906081 2.29121 3.81015
+our industry, typed occupation 2.20845 1.44448 1.38513 0.905967 2.29110 3.81015
+typed industry, our occupation 2.20845 1.44466 1.38513 0.906081 2.29121 3.81015
+                                  ratio
+our industry, our occupation   0.601345
+our industry, typed occupation 0.601315
+typed industry, our occupation 0.601345
+
+5. Columns 5, 6 and 7 with the table note's formula, change in ln(share/(1-share)), in place of the workbook's, and the ratio of column 7 to the denominator: 1.0149 0.6643 1.6792 0.4407 
+
+6. Column 7 without rounding the mean change in computer use to three digits: 2.2937 
