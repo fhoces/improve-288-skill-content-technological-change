@@ -5,8 +5,8 @@
 | Study | The Skill Content of Recent Technological Change: An Empirical Exploration |
 | Authors | David H. Autor, Frank Levy and Richard J. Murnane, 2003 |
 | Version used | Quarterly Journal of Economics 118(4), November 2003, 1279-1334, https://doi.org/10.1162/003355303322552801 (copy on the first author's page) |
-| Census score before | 4 of 7: licensed software, needs Stata; also no code for the typed college-share coefficients |
-| Census score after | 6 of 7; marks "our translation", "our code", "inputs as printed (benchmark 3.81, 1980 reference share, occupation coefficients)" |
+| Census score before | 3 of 6: licensed software, needs Stata; also no code for the typed college-share coefficients |
+| Census score after | 5 of 6; marks "our translation", "our code", "inputs as printed (benchmark 3.81, 1980 reference share, occupation coefficients)" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6); plan by Claude Fable 5.2; second check the same day by another agent on Claude Opus 5.6; under the census project's improvement protocol |
 | Cost | 4.14 dollars at API list prices: 1.82 for the code and its checks and 2.32 for the second check, both of 22 December |
@@ -125,7 +125,7 @@ occupations (to 0.1826617). Without the first rounding the result is 2.2937.
 
 How three open points are treated:
 
-- the level before stays at 4: recomputing the authors' workbook alone does not count as a re-run;
+- the level before stays at 3: recomputing the authors' workbook alone does not count as a re-run;
 - the occupation coefficients stay as printed in the main output, although the authors' own line gives all five;
 - the 44 percent that the note's formula for Panel E would give is reported above and does not enter the comparison.
 
